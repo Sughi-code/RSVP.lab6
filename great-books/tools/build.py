@@ -99,7 +99,6 @@ def footer(show_presence=True):
     return f'''<footer class="site-footer">
   <div class="shell footer-inner">
     <a href="/#about">About the catalogue</a>
-    <a href="/#analytics">Analytics preferences</a>
     {presence}
   </div>
 </footer>'''
@@ -193,8 +192,7 @@ def home(books):
       <h1>Great Books of<br class="intro-break"> the Western tradition</h1>
       <p class="lead">At the heart of a classical Western education stands the Western canon — the Great Books of the Western World, the foundational works of literature, philosophy, science and politics that shaped the European and American intellectual tradition. This site is a deep catalogue and knowledge base for those {len(books)} works: every entry carries its number in the general list and links to its own book page, where you can open the full card of the work.</p>
       <p class="presence"><span class="presence-dot" aria-hidden="true"></span>
-        Online now <span data-presence>Unavailable</span>
-        <a class="presence-settings" href="#analytics">Analytics preferences</a></p>
+        Online now <span data-presence>Unavailable</span></p>
     </div>
     <img class="intro-cover" src="/img/covers/book.svg" width="480" height="300" alt="">
   </section>
@@ -223,7 +221,6 @@ def home(books):
       <a href="https://www.sjc.edu/academic-programs/undergraduate/great-books-reading-list">St. John’s College reading list</a>
       provides a point of comparison.</p>
     <p>The SVG illustrations depict themes from the works. Some are shared across several books.</p>
-    <p>{COPY_NOTE}</p>
   </section>
   <section class="info-panel" id="analytics" aria-labelledby="analytics-heading">
     <h2 id="analytics-heading">Analytics preferences</h2>
@@ -292,7 +289,6 @@ def book_page(era, book, previous, following):
     </section>
 {bibliography}
     <p id="copy-status" class="copy-status" role="status" hidden></p>
-    <p class="copy-note">{COPY_NOTE}</p>
   </article>
   <nav class="book-pager" aria-label="More books">{after}</nav>
   <p class="back-link"><a href="/#work-{book['id']}">Back to this entry in the catalogue</a></p>
