@@ -1,0 +1,36 @@
+# Use within an HTTPS server block for the origin from data/site.json.
+# Set the TLS certificate and the PHP-FPM socket for the host.
+root /srv/great-books/public;
+index index.html;
+
+add_header X-Content-Type-Options nosniff always;
+add_header Referrer-Policy strict-origin-when-cross-origin always;
+error_page 404 /404.html;
+
+location = /404.html {
+    internal;
+}
+
+location = /index.html {
+    if ($request_uri ~ "^/index\.html(?:\?|$)") { return 301 /$is_args$args; }
+    try_files $uri =404;
+}
+
+location = /books/thomas-more-utopian.html {
+    return 301 /books/thomas-more-utopia.html$is_args$args;
+}
+
+location = /api/visitors.php {
+    include fastcgi_params;
+    fastcgi_param SCRIPT_FILENAME $document_root/api/visitors.php;
+    fastcgi_param HTTPS $https if_not_empty;
+    fastcgi_pass unix:/run/php/php8.4-fpm.sock;
+}
+
+location ~ \.php(?:/|$) {
+    return 404;
+}
+
+location / {
+    try_files $uri $uri/ =404;
+}

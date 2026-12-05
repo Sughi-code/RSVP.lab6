@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "antiquity",
+    "title": "Antiquity",
+    "subtitle": "Greek and Roman works through late antiquity",
+    "books": [
+      {
+        "id": "homer-the-iliad",
+        "author": "Homer",
+        "title": "The Iliad",
+        "cover": "epic",
+        "annotation": "A quarrel over honour drives Achilles out of battle during the siege of Troy. Homer follows the consequences for the people who depend on him, on both sides of the war.",
+        "context": "The poem draws on a Greek oral tradition and is set in the legendary Trojan War. Later Greek readers used Homer in education, and Virgil drew on Homeric epic in the Aeneid.",
+        "genre": "Epic poetry",
+        "date": "c. late 8th or early 7th century BCE",
+        "originalTitle": "Ἰλιάς",
+        "edition": {
+          "label": "The Iliad, translated by Samuel Butler",
+          "url": "https://www.gutenberg.org/ebooks/2199"
+        },
+        "question": "In Book I, what does each leader think he is owed? Who pays for their quarrel?"
+      },
+      {
+        "id": "homer-the-odyssey",
+        "author": "Homer",
+        "title": "The Odyssey",
+        "cover": "epic",
+        "annotation": "Odysseus tries to return to Ithaca after the Trojan War. The narrative also follows Penelope and Telemachus as they face the men who have taken over the household. Disguise and hospitality shape how strangers decide whom to trust.",
+        "context": "The poem belongs to the same Greek epic tradition as the Iliad. Its account of homecoming has been reworked in later literature, including James Joyce’s Ulysses.",
+        "genre": "Epic poetry",
+        "date": "c. 8th or 7th century BCE",
+        "originalTitle": "Ὀδύσσεια",
+        "edition": {
+          "label": "The Odyssey, translated by Samuel Butler",
+          "url": "https://www.gutenberg.org/ebooks/1727"
+        },
+        "question": "How do hosts in the poem decide what a stranger is owed?"
+      },
+      {
+        "id": "aeschylus-the-oresteia-trilogy-agamemnon-the-libation-bearers-the-eumenides",
+        "author": "Aeschylus",
+        "title": "The Oresteia",
+        "cover": "tragedy",
+        "annotation": "The only complete Greek trilogy: Agamemnon returns from Troy and is murdered by Clytemnestra; Orestes avenges his father and is hunted by the Furies; at Athens Athena converts the blood-feud into a trial by jury, and the Erinyes become the Kindly Ones. Justice evolves from vengeance to law across three generations of cursed house.",
+        "context": "First performed in 458 BC, shortly after reforms transferred the powers of the old aristocratic Areopagus to democratic institutions; the drama sacralizes the Athenian court and marks the moment tragedy speaks directly to civic theory.",
+        "subtitle": "Agamemnon, The Libation Bearers and The Eumenides"
+      },
+      {
+        "id": "aeschylus-prometheus-bound",
+        "author": "Aeschylus",
+        "title": "Prometheus Bound",
+        "cover": "tragedy",
+        "annotation": "Zeus chains the Titan who stole fire and gave humankind craft, speech and hope; Prometheus refuses submission, naming his crimes as benefits to mortals. The play stages defiant intellect against arbitrary power — the archetypal drama of the rebel for conscience' sake.",
+        "context": "Attributed to Aeschylus (5th century BC), though scholars long debated its authorship; rediscovered in the Romantic age, it became Shelley's Prometheus Unbound and the patron myth of every art that pits the individual against tyranny."
+      },
+      {
+        "id": "sophocles-oedipus-rex",
+        "author": "Sophocles",
+        "title": "Oedipus Rex",
+        "cover": "tragedy",
+        "annotation": "A plague strikes Thebes. Oedipus investigates the killing of the previous king and presses witnesses for answers. The tension comes from the gap between what the investigator thinks he knows and what his questions reveal.",
+        "context": "The play was written for the Athenian theatre. Aristotle discusses it in the Poetics when explaining recognition and reversal. The exact date of the first performance is uncertain.",
+        "genre": "Tragedy",
+        "date": "5th century BCE",
+        "originalTitle": "Οἰδίπους Τύραννος",
+        "edition": {
+          "label": "Oedipus the King in The Oedipus Trilogy, translated by F. Storr",
+          "url": "https://www.gutenberg.org/ebooks/31"
+        },
+        "question": "At what point does Oedipus start to treat the inquiry as a challenge to his authority?"
+      },
+      {
+        "id": "sophocles-antigone",
+        "author": "Sophocles",
+        "title": "Antigone",
+        "cover": "tragedy",
+        "annotation": "Creon forbids the burial of Polynices. His sister Antigone defies the order, invoking duties she believes predate any ruler’s decree. Their dispute asks who can claim authority over the dead.",
+        "context": "An Athenian audience would have recognised the civic importance of burial and public authority. Hegel later used the play to discuss competing claims of family and state.",
+        "genre": "Tragedy",
+        "date": "c. 441 BCE",
+        "originalTitle": "Ἀντιγόνη",
+        "edition": {
+          "label": "Antigone in The Oedipus Trilogy, translated by F. Storr",
+          "url": "https://www.gutenberg.org/ebooks/31"
+        },
+        "question": "What does Creon fear will happen if exceptions to his decree are allowed?"
+      },
+      {
+        "id": "sophocles-oedipus-at-colonus",
+        "author": "Sophocles",
+        "title": "Oedipus at Colonus",
+        "cover": "tragedy",
+        "annotation": "The blinded outcast arrives at Colonus near Athens, is taken in by Theseus, and dies not in humiliation but transfigured, promising his burial place as a blessing to the city that shelters him. Suffering is transfigured into sacred power in Sophocles' last play.",
+        "context": "Written during the final years of the Peloponnesian War and produced posthumously in 401 BC; its praise of Athens and its mysterious theology of the hero's tomb made it both civic testament and enigmatic summing-up of a life spent on fate."
+      },
+      {
+        "id": "sophocles-philoctetes",
+        "author": "Sophocles",
+        "title": "Philoctetes",
+        "cover": "tragedy",
+        "annotation": "Nine years marooned on Lemnos with a festering wound and Heracles' bow, Philoctetes is approached by Odysseus and Neoptolemus with orders to steal the arrows needed to take Troy; the young hero's revulsion at deceit becomes the play's moral pivot. Pain, pity and honesty versus military necessity.",
+        "context": "Produced 409 BC when Athenian realpolitik abroad clashed with professed civic ideals; Tennyson and many modern dramatists reworked its question — can a good end excuse a rotten means?"
+      },
+      {
+        "id": "herodotus-the-histories",
+        "author": "Herodotus",
+        "title": "The Histories",
+        "cover": "history",
+        "annotation": "A vast inquiry into the Persian Wars that digresses endlessly and brilliantly: Egyptian customs, Scythian geography, Babylon's walls, the debates of Greeks and barbarians. Freedom versus despotism is framed as the cause worth fighting for, told with curiosity rather than condescension.",
+        "context": "Composed c. 440–425 BC by an author from Halicarnassus who recited parts at Panhellenic games; Cicero called him \"the father of history,\" Thucydides implicitly rejected his method, and today he stands as the founder of ethnography too."
+      },
+      {
+        "id": "thucydides-history-of-the-peloponnesian-war",
+        "author": "Thucydides",
+        "title": "History of the Peloponnesian War",
+        "cover": "history",
+        "annotation": "An austere, evidence-driven account of the war between Athens and Sparta, punctuated by set speeches — Pericles' Funeral Oration, the Melian Dialogue's brutal realism, the disaster at Syracuse. Human nature, judged from within the plague-ridden city, is declared \"a possession for all time.\"",
+        "context": "Written by an Athenian general exiled for losing Amphipolis (424 BC); refusing oracles and marvels, he invented political science and \"realist\" international relations, quoted by every strategist from Clausewitz to Kissinger."
+      },
+      {
+        "id": "euripides-medea",
+        "author": "Euripides",
+        "title": "Medea",
+        "cover": "tragedy",
+        "annotation": "Jason abandons Medea for a Corinthian princess; the betrayed sorceress kills the bride and bridegroom and, in the plays most terrible stroke, her own sons, escaping in the sun-god's chariot. Passion, exile and revenge are argued from the foreign woman's point of view.",
+        "context": "Produced 431 BC, the year the Peloponnesian War began; Euripides' psychological realism and rhetorical women broke with Aeschylean solemnity, and his Medea has been restaged endlessly as a study of rage gendered and racialized."
+      },
+      {
+        "id": "euripides-the-bacchae",
+        "author": "Euripides",
+        "title": "The Bacchae",
+        "cover": "tragedy",
+        "annotation": "Dionysus returns to Thebes as god and stranger; king Pentheus bans the new cult and spies on the maenads on Cithaeron, only to be torn apart by his own mother in divine madness. Reason and ecstasy collide without reconciliation, and piety is shown as neither safe nor simple.",
+        "context": "Written in Macedon and produced posthumously in 405 BC; Nietzsche's Birth of Tragedy built its Apollonian/Dionysian pair on this play, and scholars still debate whether it endorses or dismantles the religion of its title-god."
+      },
+      {
+        "id": "euripides-hippolytus",
+        "author": "Euripides",
+        "title": "Hippolytus",
+        "cover": "tragedy",
+        "annotation": "Phaedra's nurse betrays her secret love for stepson Hippolytus, devoted to Artemis and virginity; a false accusation destroys the youth, and Poseidon's curse finishes what shame began. The goddess Artemis closes the play with the promise of future rites at Troezen.",
+        "context": "Produced 428 BC with prize-winning success; its anatomy of illicit desire, speech and slander made it a touchstone for psychoanalytic readings, and Racine's Phèdre rewrote it for the French classical stage."
+      },
+      {
+        "id": "aristophanes-the-clouds",
+        "author": "Aristophanes",
+        "title": "The Clouds",
+        "cover": "comedy",
+        "annotation": "Strepsiades, drowning in debts, sends his son to Socrates' Thinkery, where Argument Worse teaches him to cheat creditors; when the clever pupil beats his father, the old man torches the school. Comic assault on intellectual fashion, sophistry and the corruption of filial duty.",
+        "context": "Produced 423 BC, with the historical Socrates caricatured on stage — one root of the later charge that philosophy corrupted Athenian youth; the play remains our earliest witness to Socrates and to Old Comedy's freedom to insult."
+      },
+      {
+        "id": "aristophanes-lysistrata",
+        "author": "Aristophanes",
+        "title": "Lysistrata",
+        "cover": "comedy",
+        "annotation": "The women of Greece, led by Athenian Lysistrata, organize a sex strike and seize the Acropolis treasury to force their husbands to end the Peloponnesian War. Bodily farce turns into anti-war satire, with Spartans and Athenians reconciled by appetite.",
+        "context": "Staged 411 BC in the crisis year of the Sicilian disaster and oligarchic coup; its pan-Hellenic longing for peace makes it the most performed protest comedy in the modern repertoire."
+      },
+      {
+        "id": "plato-the-apology-of-socrates",
+        "author": "Plato",
+        "title": "The Apology of Socrates",
+        "cover": "philosophy",
+        "annotation": "Socrates defends himself in court against Meletus, Anytus and Lycon: the examined life, the divine sign, refusal to flee or beg. He claims poverty as proof of integrity and warns Athens that silencing him wounds itself more than him.",
+        "context": "Delivered 399 BC after the democracy's restoration; Plato, present at the trial, shaped testimony into philosophy's founding act of conscience — the model for every later defense of free thought, from Christian apologies to dissent trials."
+      },
+      {
+        "id": "plato-crito",
+        "author": "Plato",
+        "title": "Crito",
+        "cover": "philosophy",
+        "annotation": "In prison awaiting execution, Socrates refuses Crito's bribe-aided escape, arguing before the personified Laws of Athens that one must never return wrong for wrong and that a citizen who enjoyed the city's benefits may not now destroy them.",
+        "context": "Written as part of the early \"Socratic\" dialogues (c. 390s BC); its consent theory of obligation anticipates social-contract thinkers and frames the obey-the-law-even-unjustly problem that still divides legal philosophy."
+      },
+      {
+        "id": "plato-phaedo",
+        "author": "Plato",
+        "title": "Phaedo",
+        "cover": "philosophy",
+        "annotation": "The death-day of Socrates in dialogue with Simmias and Cebes: arguments for the soul's immortality from opposites, recollection and kinship to the unchanging, interrupted by calm rebukes of despair and the final dose of hemlock. Philosophy practiced as rehearsal for dying.",
+        "context": "Set on the very day of the execution (399 BC) yet composed later, likely mid-380s; transmitted Pythagorean ideas into the mainstream and became the West's standard scene of the good death until Boethius."
+      },
+      {
+        "id": "plato-symposium",
+        "author": "Plato",
+        "title": "Symposium",
+        "cover": "love",
+        "annotation": "At Agathon's victory feast, speakers climb from bodily love to love of beautiful souls, laws, knowledge and finally Beauty itself — Diotima's ladder — while drunken Alcibiades bursts in praising Socrates as the living image of that ascent.",
+        "context": "Dramatized c. 416 BC, written c. 380s; it fixed the vocabulary of Platonic love, inspired Renaissance commentaries (Ficino), and remains the central philosophical text on eros, friendship and rhetoric."
+      },
+      {
+        "id": "plato-the-republic",
+        "author": "Plato",
+        "title": "The Republic",
+        "cover": "justice",
+        "annotation": "Socrates and his interlocutors ask why anyone should act justly. They imagine a city in order to examine education, political power and the forces that shape a person’s character.",
+        "context": "The Republic belongs to Plato’s dialogues from the fourth century BCE. Its arguments about rulers and citizens are intertwined with questions about knowledge, including the allegory of the cave in Book VII.",
+        "genre": "Philosophical dialogue",
+        "date": "4th century BCE",
+        "originalTitle": "Πολιτεία",
+        "edition": {
+          "label": "The Republic, translated by Benjamin Jowett",
+          "url": "https://www.gutenberg.org/ebooks/1497"
+        },
+        "question": "In Book II, what does the ring of Gyges test about the reasons people give for acting justly?"
+      },
+      {
+        "id": "plato-meno",
+        "author": "Plato",
+        "title": "Meno",
+        "cover": "philosophy",
+        "annotation": "Can virtue be taught? Socrates reduces Meno to aporia, then demonstrates learning as recollection using an uneducated slave boy and geometry; at the end, virtue looks like right opinion given by god rather than knowledge — an unresolved, deliberately provocative ending.",
+        "context": "Early-middle dialogue (c. 385 BC) staging the encounter with sophistic pedagogy; its paradox of inquiry (\"how will you look for what you don't know?\") still drives epistemology and education theory."
+      },
+      {
+        "id": "plato-gorgias",
+        "author": "Plato",
+        "title": "Gorgias",
+        "cover": "rhetoric",
+        "annotation": "Rhetoric, says Socrates against Gorgias, Polus and the brute-calculating Callicles, is flattery like cookery; better to suffer injustice than commit it, and the unexamined political life is worthless. Callicles' might-makes-right naturalism gets the strongest answer unnamed.",
+        "context": "Written c. 385 BC when Isocratean rhetoric trained Athens' elites; the dialogue is Plato's declaration of philosophy's war on persuasion-as-power, echoing in every later critique of propaganda."
+      },
+      {
+        "id": "plato-timaeus",
+        "author": "Plato",
+        "title": "Timaeus",
+        "cover": "astronomy",
+        "annotation": "Cosmology as \"likely story\": a demiurge shapes the world from a receptacle after eternal forms, weaving soul through the cosmos with mathematical ratios; the Atlantis digression frames virtuous Athens against hubristic island empire.",
+        "context": "Composed c. 360 BC; translated partly into Latin by Cicero and Calcidius, it supplied the Middle Ages and Renaissance their chief pagan account of creation, and its geometric atomism prefigured natural philosophy."
+      },
+      {
+        "id": "aristotle-nicomachean-ethics",
+        "author": "Aristotle",
+        "title": "Nicomachean Ethics",
+        "cover": "ethics",
+        "annotation": "Happiness as activity of soul in accordance with virtue over a complete life; character formed by habit, choice as mean between excess and defect, friendship and pleasure analyzed, and theoretical wisdom crowned at the end.",
+        "context": "Lectures of the Lyceum (4th c. BC), edited perhaps by his son; via the Arabic commentators, Aquinas and the modern revival of virtue ethics, it remains the alternative system to Kant and utilitarianism."
+      },
+      {
+        "id": "aristotle-politics",
+        "author": "Aristotle",
+        "title": "Politics",
+        "cover": "politics",
+        "annotation": "Man is by nature a political animal; the city exists for the good life, not mere living. Regimes are classified by who rules and for whom, revolution diagnosed and prevented, the middle constitution praised, slavery and education discussed without apology.",
+        "context": "Taught while Alexander tutored by Aristotle matured the imperial horizon Athens could not survive; it is the first systematic comparative politics and still structures textbooks on regimes and citizenship."
+      },
+      {
+        "id": "aristotle-poetics",
+        "author": "Aristotle",
+        "title": "Poetics",
+        "cover": "tragedy",
+        "annotation": "Tragedy defined as imitation of a serious, complete action arousing pity and fear with catharsis; plot over character, reversal and recognition, hamartia, unity of action; epic and (lost) comedy appended.",
+        "context": "Lectures c. 335 BC, recovered in the Renaissance after 1498 Latin printing; it dictated neoclassical unities for two centuries and still supplies screenwriting manuals their vocabulary of arc and turn."
+      },
+      {
+        "id": "aristotle-physics",
+        "author": "Aristotle",
+        "title": "Physics",
+        "cover": "science",
+        "annotation": "Nature as principle of motion and rest: change analyzed through matter and form, privation and the four causes; place, void, infinity, time and chance dissected; the unmoved mover introduced at the summit of the argument.",
+        "context": "Core of the Lyceum curriculum (4th c. BC); received wholesale by Islamic and medieval Latin science, it was the framework Galileo and Newton had to break — and its concept of time still provokes philosophers of physics."
+      },
+      {
+        "id": "aristotle-metaphysics",
+        "author": "Aristotle",
+        "title": "Metaphysics",
+        "cover": "metaphysics",
+        "annotation": "First philosophy asks being qua being: substance, actuality and potentiality, form and matter, the categories, and the principle of non-contradiction defended against all comers; theology arrives as thought thinking itself.",
+        "context": "Compiled in the 1st c. BC by Andronicus from lectures (4th c. BC) whose editorial order still puzzles; it set the agenda — ousia, essence, existence — for Aquinas, Descartes, Kant and Heidegger alike."
+      },
+      {
+        "id": "euclid-elements",
+        "author": "Euclid",
+        "title": "Elements",
+        "cover": "math",
+        "annotation": "From definitions, postulates and common notions, 13 books build number theory, geometry of magnitudes and proportion by exhaustion — including the prime infinitude, the golden section and the five solids. Proof, not measurement, is the invention.",
+        "context": "Systematized earlier results at Alexandria c. 300 BC under the Ptolemies; the most-used textbook ever written, it taught Locke, Newton and Lincoln to reason, and its axiomatic ideal governs mathematics to this day."
+      },
+      {
+        "id": "cicero-on-duties",
+        "author": "Cicero",
+        "title": "On Duties",
+        "cover": "ethics",
+        "annotation": "A manual for his son: the honestum versus the utile, obligations of justice, beneficence, good faith, the perils of ambition, and casuistry for office-holders. Stoic morality dressed for Roman practical life.",
+        "context": "Written 44 BC after Caesar's assassination, as Cicero tried to hand republican ethics to the next generation; printed after Gutenberg as one of the first secular best-sellers, it shaped Erasmus, Enlightenment statesmen and business-ethics syllabi."
+      },
+      {
+        "id": "cicero-on-the-commonwealth",
+        "author": "Cicero",
+        "title": "On the Commonwealth",
+        "cover": "politics",
+        "annotation": "Dialogue in Scipio's circle on the mixed constitution, justice as the bond of commonwealth, the dream of the just ruler, and the famous closing vision — the Dream of Scipio — of earth's smallness seen from the stars.",
+        "context": "Composed c. 54–51 BC in the shadow of collapsing republicanism; largely lost until 1819 palimpsest finds, its Scipionic scheme fed medieval and American ideas of balanced government."
+      },
+      {
+        "id": "lucretius-on-the-nature-of-things",
+        "author": "Lucretius",
+        "title": "On the Nature of Things",
+        "cover": "atom",
+        "annotation": "Epicurean physics in hexameters: atoms and void, the soul mortal, religion as fear to be trampled, weather and earthquakes explained naturally, and the swerve freeing will — ending with the grim picture of the Athenian plague.",
+        "context": "Published c. 55 BC amid late-Republic superstition and civil strife; preserved by accident in a monastery copy rediscovered by Poggio in 1417, it electrified Renaissance materialism and modern atomic theory."
+      },
+      {
+        "id": "virgil-the-aeneid",
+        "author": "Virgil",
+        "title": "The Aeneid",
+        "cover": "epic",
+        "annotation": "Troy's refugee Aeneas carries father, gods and household to Italy, loving Dido and losing her, descending to the underworld to meet Anchises and Rome's unborn host, and killing Turnus in anger the poem weighs terribly. Pietas tested by fate and fury.",
+        "context": "Written 29–19 BC to Augustus's settlement, deliberately surpassing Homer and Ennius; it became the school-text of empire, the Christian sibyl's prophecy (Fourth Eclogue), and Dante's guide through Hell and Purgatory."
+      },
+      {
+        "id": "horace-odes",
+        "author": "Horace",
+        "title": "Odes",
+        "cover": "lyric",
+        "annotation": "Four books of lyric meters rendered in Latin: carpe diem, wine and roses, civic hymns for Augustus's moral revival, friends lost and envy dodged — irony and gravity sharing one cup.",
+        "context": "Published c. 23–13 BC under Maecenas' circle, adapting Alcaeus and Sappho to Roman idiom; its odes set the tone for two millennia of European lyric, from Ronsard to the Georgian poets."
+      },
+      {
+        "id": "ovid-metamorphoses",
+        "author": "Ovid",
+        "title": "Metamorphoses",
+        "cover": "myth",
+        "annotation": "Fifteen books of myth woven into one continuous flow: Daphne into laurel, Phaethon's fall, Arachne's web, Narcissus's pool, human ages hardening from gold to iron, ending with Caesar's star and Ovid's own immortal work.",
+        "context": "Completed AD 8, just before Augustus exiled the poet to Tomis for carmen et error; it became the Middle Ages' mythology handbook, source of Gothic sculpture, Titian, Bernini and Shakespeare's imagery."
+      },
+      {
+        "id": "plutarch-lives-of-the-noble-greeks-and-romans-parallel-lives",
+        "author": "Plutarch",
+        "title": "Lives of the Noble Greeks and Romans (Parallel Lives)",
+        "cover": "history",
+        "annotation": "Paired biographies — Theseus/Romulus, Alexander/Caesar, Demosthenes/Cicero — compare virtue and vice through anecdote and character rather than chronology, asking how great men rose and fell and what readers should imitate.",
+        "context": "Written c. AD 100–120 under Trajan and Hadrian by a Delphic priest; Amyot's French and North's English translations made it Shakespeare's Plutarch and the founders' favorite — Jefferson's dinner-table text."
+      },
+      {
+        "id": "epictetus-discourses-and-enchiridion-the-golden-sayings",
+        "author": "Epictetus",
+        "title": "Discourses and Enchiridion (The Golden Sayings)",
+        "cover": "philosophy",
+        "annotation": "What is up to us: judgment, impulse, desire; what is not: body, reputation, possessions. Adversity as training, exile as classroom, and the serenity of wanting only what the world can give freely.",
+        "context": "A freed slave lecturing at Nicopolis after Domitian expelled philosophers (c. AD 95–135); his student Arrian wrote down the Discourses and the handbook; Hadrian admired him, and Hadrian-like Marcus Aurelius proved his method livable."
+      },
+      {
+        "id": "tacitus-the-annals",
+        "author": "Tacitus",
+        "title": "The Annals",
+        "cover": "history",
+        "annotation": "From Tiberius to Nero: principate dissected as school of hypocrisy, informers flourishing, virtue punished, liberty flattered and betrayed — reported in a Latin of telegraphic, poisoned brevity.",
+        "context": "Composed c. AD 110–120 under Trajan and Hadrian by a consul who had served Domitian's regime; half survives, and its anatomy of unfreedom inside prosperity became the mirror held up to every autocracy since."
+      },
+      {
+        "id": "marcus-aurelius-meditations",
+        "author": "Marcus Aurelius",
+        "title": "Meditations",
+        "cover": "meditation",
+        "annotation": "Private notebooks of an emperor on campaign: impermanence, the ruling faculty, duty to the cosmopolis, waking each morning resolved to meet interference and ingratitude without ceasing to be a human being.",
+        "context": "Written in Greek c. AD 170–180 in Danubian camps during war and plague; unpublished by design, it survived manuscripts and monasteries to become the stoic bible of William James, George Kennan and countless ordinary readers."
+      },
+      {
+        "id": "ptolemy-almagest",
+        "author": "Ptolemy",
+        "title": "Almagest",
+        "cover": "astronomy",
+        "annotation": "The complete astronomy of antiquity: spheres, deferents and epicycles tabulated with trigonometric tables, star catalogue, solar and lunar theories, predictive apparatus — mathematics doing what philosophy only imagined.",
+        "context": "Compiled c. AD 150 in Alexandria; translated into Arabic as al-Majisti, it ruled Islamic observatories and medieval Europe until Copernicus answered it directly — the paradigm Kuhn chose as his example."
+      },
+      {
+        "id": "plotinus-the-enneads",
+        "author": "Plotinus",
+        "title": "The Enneads",
+        "cover": "light",
+        "annotation": "Six sets of nine treatises ascending from sensible beauty to Soul, Intellect and the One beyond being; emanation without diminution, evil as privation, and the flight of the alone to the Alone.",
+        "context": "Lectures of a Roman teacher (AD 204–270) written down and arranged by Porphyry; baptized by Augustine's reading and by Renaissance Ficino, Neoplatonism saturated Byzantine, medieval and German Idealist mysticism."
+      },
+      {
+        "id": "augustine-of-hippo-confessions",
+        "author": "Augustine of Hippo",
+        "title": "Confessions",
+        "cover": "confession",
+        "annotation": "Restless heart until it rests in God: stolen pears, concubine, Cicero's Hortensius, Milan garden, Monica's tears — autobiography as prayer, memory dissected, time puzzled (\"what then is time?\").",
+        "context": "Written c. AD 397–398 by the newly consecrated bishop of Hippo against his Manichaean past; it invented introspective confession and shaped Pascal, Rousseau and the modern memoir."
+      },
+      {
+        "id": "augustine-of-hippo-the-city-of-god",
+        "author": "Augustine of Hippo",
+        "title": "The City of God",
+        "cover": "two-cities",
+        "annotation": "After Rome's 410 sack, pagans blamed Christianity; Augustine answers with two cities — of earthly love and of heavenly — reading all history as their intertwined pilgrimage toward judgment and the vision of peace.",
+        "context": "Composed c. AD 413–426 against Donatist and Pelagian controversies too; it furnished the Middle Ages its philosophy of history, and its just-war and church-state questions remain live."
+      }
+    ]
+  },
+  {
+    "id": "middle-ages",
+    "title": "Middle Ages and Renaissance",
+    "subtitle": "Medieval literature and early modern humanism",
+    "books": [
+      {
+        "id": "unknown-author-the-song-of-roland",
+        "author": "Unknown Author",
+        "title": "The Song of Roland",
+        "cover": "epic",
+        "annotation": "Rearguard at Roncevaux: Roland sounds the oliphant too late, Ganelon's treason, die-hard loyalty, and Charlemagne's vengeance — feudal honor sung with blunt, hammering repetitions.",
+        "context": "Oldest major French epic, c. 1100, recited by jongleurs before crusading audiences; it codifies vassal-love and holy war, standing beside Beowulf as the charter of medieval heroic poetics."
+      },
+      {
+        "id": "unknown-author-beowulf",
+        "author": "Unknown Author",
+        "title": "Beowulf",
+        "cover": "epic",
+        "annotation": "A Geat comes to Hrotgar's mead-hall, tears Grendel's arm off, kills the monster's mother, and fifty years later dies fighting the dragon — fame measured against the transience of halls and rings.",
+        "context": "Unique manuscript c. 1000 in Old English alliterative verse preserving older Scandinavian legend; Tolkien's 1936 lecture made it scholarship, and its elegiac temper informs modern fantasy."
+      },
+      {
+        "id": "thomas-aquinas-summa-theologiae",
+        "author": "Thomas Aquinas",
+        "title": "Summa Theologiae",
+        "cover": "summa",
+        "annotation": "The whole of Christian doctrine ordered as questions and articles — God's existence five ways, Trinity, creation, fall, law and grace, Christ and sacraments — answering objections with surgical clarity.",
+        "context": "Written 1265–1274 after Aristotle's recovery via Albertus Magnus; left unfinished (\"straw\") after a mystical halt, it became Catholicism's reference text and the base of neo-Thomist revivals."
+      },
+      {
+        "id": "dante-alighieri-the-divine-comedy",
+        "author": "Dante Alighieri",
+        "title": "The Divine Comedy",
+        "cover": "divine",
+        "annotation": "A pilgrim who has lost his way travels through Hell, Purgatory and Paradise. The people he encounters bring theological questions into contact with the political quarrels of Dante’s Italy.",
+        "context": "Dante wrote in the Italian vernacular in the early fourteenth century. He was exiled from Florence in 1302. Several encounters in the poem reflect the party struggles that shaped his life.",
+        "genre": "Narrative poetry",
+        "date": "early 14th century",
+        "originalTitle": "Commedia",
+        "edition": {
+          "label": "The Divine Comedy, translated by Henry Wadsworth Longfellow",
+          "url": "https://www.gutenberg.org/ebooks/1004"
+        },
+        "question": "In Inferno, Canto I, what can Virgil offer the pilgrim, and where does his guidance end?"
+      },
+      {
+        "id": "dante-alighieri-vita-nuova-the-new-life",
+        "author": "Dante Alighieri",
+        "title": "Vita Nuova",
+        "cover": "love",
+        "annotation": "Prose commentary framing lyrics: first sight of Beatrice at nine, her death, visions and consolations — courtly love turned into theology of the beloved as window to God.",
+        "context": "Written c. 1292–1294 after Beatrice Portinari's death, among stilnovista experiments; it prepared the Comedy and became the template for Petrarch's Laura and all later autobiographical love-books.",
+        "subtitle": "The New Life"
+      },
+      {
+        "id": "francesco-petrarch-canzoniere-the-book-of-songs",
+        "author": "Francesco Petrarch",
+        "title": "Canzoniere",
+        "cover": "lyric",
+        "annotation": "366 poems to Laura, alive and dead: sonnets, canzoni, sestinas cycling through hope, regret, self-accusation — passion examined with a humanist's double vision, divided between earth and heaven.",
+        "context": "Worked over decades (c. 1330s–1374) by the first \"modern\" writer, crowned poet on the Capitol in 1415-equivalent ceremony; its Petrarchism dominated European lyric for three centuries.",
+        "subtitle": "The Book of Songs"
+      },
+      {
+        "id": "geoffrey-chaucer-the-canterbury-tales",
+        "author": "Geoffrey Chaucer",
+        "title": "The Canterbury Tales",
+        "cover": "pilgrim",
+        "annotation": "Pilgrims from knight to miller tell tales en route to Canterbury: courtly romance, fabliau, sermon, saint's life — genre colliding with class and personality in lively Middle English debate.",
+        "context": "Written c. 1387–1400 after Italian sojourns exposed Chaucer to Boccaccio; left fragmentary, it legitimized English as literary language and founded its realist, self-aware tradition."
+      },
+      {
+        "id": "niccolo-machiavelli-the-prince",
+        "author": "Niccolò Machiavelli",
+        "title": "The Prince",
+        "cover": "prince",
+        "annotation": "Advice to a new prince: arms, fortune, virtù, fox and lion, cruelty well used, and the warning that it is safer to be feared than loved — politics described as it works, not as it should.",
+        "context": "Drafted 1513 after Medici restored Florence dismissed and tortured him; circulated in manuscript, printed 1532 and soon blacklisted, it split reason of state from morality and coined \"Machiavellian.\""
+      },
+      {
+        "id": "niccolo-machiavelli-discourses-on-livy",
+        "author": "Niccolò Machiavelli",
+        "title": "Discourses on Livy",
+        "cover": "republic",
+        "annotation": "Reading Rome's first decade: republics outlast princedoms, conflict of nobles and people breeds liberty, religion as civic bond, conspiracies fail, expansion corrupts — mixed constitution defended historically.",
+        "context": "Written c. 1513–1519 alongside The Prince for the same exile; adopted by 18th-century commonwealthmen and the American founders as the manual of free-statecraft."
+      },
+      {
+        "id": "desiderius-erasmus-the-praise-of-folly",
+        "author": "Desiderius Erasmus",
+        "title": "The Praise of Folly",
+        "cover": "folly",
+        "annotation": "Folly herself declaims that self-deception moves the world — popes, princes, scholars, monks all nourished by flattery — a paradoxical encomium veiling sharp humanist critique of the Church.",
+        "context": "Declared c. 1509 at Thomas More's table (Moria = folly, More's name punned), printed 1511; its Greek philological program and satires prepared Reformation fault-lines it refused to join."
+      },
+      {
+        "id": "thomas-more-utopia",
+        "author": "Thomas More",
+        "title": "Utopia",
+        "cover": "utopia",
+        "annotation": "Raphael Hythloday describes an island organised around common property and regulated work. His account grows out of a dispute about poverty and punishment in Europe, and the framing dialogue leaves room to doubt his answers.",
+        "context": "More published the work in Latin in 1516. Its island belongs to the period of European encounters with the Americas, while its dialogue borrows a form familiar from classical political philosophy.",
+        "genre": "Political satire",
+        "date": "1516",
+        "originalTitle": "Utopia",
+        "edition": {
+          "label": "Utopia, translated by Gilbert Burnet",
+          "url": "https://www.gutenberg.org/ebooks/2130"
+        },
+        "question": "Where do the travel narrative and the framing dialogue invite different judgments of the island?"
+      },
+      {
+        "id": "francois-rabelais-gargantua-and-pantagruel",
+        "author": "François Rabelais",
+        "title": "Gargantua and Pantagruel",
+        "cover": "comedy",
+        "annotation": "Giants born roaring: abbey of Theleme (\"Do What Thou Wilt\"), wine-folk, drolls, quests for the Holy Bottle — colossal appetite and learned parody satirizing scholasticism, law and war.",
+        "context": "Printed 1532–1564 under a mock-monk pseudonym amid Franciscan and Calvinist quarrels; condemned by Sorbonne, it inherited carnival's license and seeded the modern novel's polyphony."
+      },
+      {
+        "id": "john-calvin-institutes-of-the-christian-religion",
+        "author": "John Calvin",
+        "title": "Institutes of the Christian Religion",
+        "cover": "theology",
+        "annotation": "Faith organized: knowledge of God and of ourselves, Scripture as lens, providence, election, depravity, church and sacraments, civil authority — systematic Protestant theology in lucid, severe Latin prose.",
+        "context": "First edition 1536, expanded till 1559 from Geneva's discipline-state; it shaped Presbyterian, Puritan and Dutch resistance cultures and Atlantic work-ethics debates."
+      },
+      {
+        "id": "michel-de-montaigne-essays",
+        "author": "Michel de Montaigne",
+        "title": "Essays",
+        "cover": "essay",
+        "annotation": "\"I am myself the matter of my book\": cannibals, coaches, thumbs, sorrow, education, friendship — judgement tested on custom and the self, scepticism lived as sociability.",
+        "context": "Retired to his tower 1571 amid France's Wars of Religion, published 1580, revised till death 1592; La Boétie's friendship anchored it, and it founded introspective prose as a genre."
+      }
+    ]
+  },
+  {
+    "id": "enlightenment",
+    "title": "Science and Enlightenment",
+    "subtitle": "Seventeenth- and eighteenth-century works",
+    "books": [
+      {
+        "id": "william-shakespeare-hamlet",
+        "author": "William Shakespeare",
+        "title": "Hamlet",
+        "cover": "ghost",
+        "annotation": "Ghost, play-within-a-play, delay, \"to be or not to be\": a scholar-prince tasked with revenge finds action poisoning thought, and Denmark a prison — interiority invented on the public stage.",
+        "context": "Written c. 1600–1601 from a lost earlier Hamlet and Saxo's legend; Goethe, Coleridge, Freud and Kozintsev each claimed it, and it remains the West's touchstone of consciousness."
+      },
+      {
+        "id": "william-shakespeare-king-lear",
+        "author": "William Shakespeare",
+        "title": "King Lear",
+        "cover": "tragedy",
+        "annotation": "Dividing a kingdom by flattery, Lear casts out Cordelia and finds truth in storm: nothing, folly, service and the howl of abandonment — redemption arriving too late to stop the hanging.",
+        "context": "Written c. 1605–1606 from Holinshed and an earlier King Lear; the dual-plot Quarto differs from the Folio, and its bleakness shocked Tate into a happy Restoration rewrite."
+      },
+      {
+        "id": "william-shakespeare-macbeth",
+        "author": "William Shakespeare",
+        "title": "Macbeth",
+        "cover": "witch",
+        "annotation": "Victors meet weird sisters, prophecy kindles murder, guilt haunts sleepless kingship — the shortest tragedy is a study of ambition's psychology and Scotland's healing.",
+        "context": "Composed c. 1606 for James I, flattering demonology and Banquo's royal lineage from Holinshed; its witch-scenes shaped centuries of performance superstition (\"the Scottish play\")."
+      },
+      {
+        "id": "william-shakespeare-othello",
+        "author": "William Shakespeare",
+        "title": "Othello",
+        "cover": "jealousy",
+        "annotation": "The Moor's marriage to Desdemona poisoned by Iago's stage-managed jealousy: handkerchief, whispers, smothered innocence — racism and self-loathing exploited by motiveless malignity.",
+        "context": "Written c. 1603–1604 from Cinthio's tale; Othello's turbaned Venetian-hero status and Iago's soliloquies made it a laboratory of race, gender and manipulation criticism."
+      },
+      {
+        "id": "william-shakespeare-sonnets",
+        "author": "William Shakespeare",
+        "title": "Sonnets",
+        "cover": "sonnet",
+        "annotation": "154 poems to a fair youth and a dark mistress: procreation urged, time defied, rivalry and lust confessed, love \"not love which alters when it alteration finds\" — desire argued with its own contradictions.",
+        "context": "Circulated privately 1590s, printed 1609 to Mr. W.H.; they renamed Shakespeare's biography into mystery and established the sequence as a modern lyric form."
+      },
+      {
+        "id": "miguel-de-cervantes-don-quixote",
+        "author": "Miguel de Cervantes",
+        "title": "Don Quixote",
+        "cover": "donquixote",
+        "annotation": "A gentleman reads chivalry romances till he rides out as knight-errant with Sancho Panza: windmills, galley-slaves, the barred library-burning — illusion honored and mocked at once, and the first modern novel laughs at itself.",
+        "context": "Part One 1605 after captivity at Lepanto and tax-office disgrace; Part Two 1615 answers a fake sequel by Avellaneda, inventing metafiction four centuries early."
+      },
+      {
+        "id": "francis-bacon-novum-organum",
+        "author": "Francis Bacon",
+        "title": "Novum Organum",
+        "cover": "science",
+        "annotation": "Idols of tribe, cave, marketplace, theatre cleared away; induction by tables of presence, absence and degrees; heat, weight, form sought — science re-founded on patient experiment, not syllogism.",
+        "context": "Published 1620 after Lord Chancellorship's fall for bribery; its methodological manifesto fed the Royal Society and the Enlightenment's cult of useful knowledge."
+      },
+      {
+        "id": "francis-bacon-new-atlantis",
+        "author": "Francis Bacon",
+        "title": "New Atlantis",
+        "cover": "utopia",
+        "annotation": "Christians lost in Bensalem find Solomon's House: organized research, air-ships, oaths of secrecy, and commerce with revelation — techno-utopia with a pious frame.",
+        "context": "Left unfinished at Bacon's death 1626, printed 1627; it projected the research institute and inspired colonial and scientific-propaganda utopias."
+      },
+      {
+        "id": "rene-descartes-discourse-on-the-method",
+        "author": "René Descartes",
+        "title": "Discourse on the Method",
+        "cover": "method",
+        "annotation": "Right use of reason: provisional morals, the cogito glimpsed mid-doubt, God's veracity guaranteeing clear and distinct ideas, mechanics of animals-as-machines — modest prose covering revolutionary demolition.",
+        "context": "Published 1637 anonymously with essays on optics, meteorology, geometry; written after the 1633 Galileo affair chilled Descartes, it opens modern philosophy's subject-centered turn."
+      },
+      {
+        "id": "rene-descartes-meditations-on-first-philosophy",
+        "author": "René Descartes",
+        "title": "Meditations on First Philosophy",
+        "cover": "doubt",
+        "annotation": "Six meditations: senses doubted, dream hypothesis, evil genius, I think therefore I am, wax and imagination, God's existence via perfection, error from will exceeding intellect, matter res extensa.",
+        "context": "Published 1641 with Objections from Mersenne's circle (Arnauld, Hobbes, Gassendi); it set epistemology's agenda — foundationalism, mind-body, other minds — still contested."
+      },
+      {
+        "id": "thomas-hobbes-leviathan",
+        "author": "Thomas Hobbes",
+        "title": "Leviathan",
+        "cover": "leviathan",
+        "annotation": "State of nature as war of all against all; covenant authorizes the sovereign whose sword makes law, religion public, and rebellion irrational — \"Mortal God\" built from psychology and geometry of the passions.",
+        "context": "Published 1651 during Civil War exile under Protectorate; scandalized Anglicans and royalists alike, it remains the charter of social-contract theory and political absolutism's clearest case."
+      },
+      {
+        "id": "john-milton-paradise-lost",
+        "author": "John Milton",
+        "title": "Paradise Lost",
+        "cover": "paradise",
+        "annotation": "Satan's revolt, Chaos traversed, Eden tempted, Fall narrated by a blind poet invoking Heavenly Muse — freedom foreknown, \"justify the ways of God to men,\" and heroic sin made tragically attractive.",
+        "context": "Dictated after 1660 Restoration blinded Milton lost his office and hoped regicide cause; blank-verse epic answered Renaissance romance and shaped Blake, Wordsworth, SF dystopias."
+      },
+      {
+        "id": "john-milton-areopagitica",
+        "author": "John Milton",
+        "title": "Areopagitica",
+        "cover": "freedom",
+        "annotation": "Against the Licensing Order: books not dumb things, truth scattered in pieces, good and evil knowledge inseparable, licensing insults England's maturity — the founding argument for press liberty.",
+        "context": "Speech-shaped pamphlet of 1644 amid Presbyterian press controls Milton himself had used; read by Jefferson and Mill as precedent of free-market-of-ideas doctrine."
+      },
+      {
+        "id": "blaise-pascal-pensees",
+        "author": "Blaise Pascal",
+        "title": "Pensées",
+        "cover": "heart",
+        "annotation": "Fragments for an Apology: greatness and wretchedness of man, the God of Abraham not philosophers, wager under uncertainty, diversion from thinking, hidden Jesus — reason brought to its knees, then comforted.",
+        "context": "Jansenist exile from Jesuit Paris, drafted c. 1656–1662 before death at 39; first published 1670 in Port-Royal edit, it became existentialism's and apologetics' shared notebook."
+      },
+      {
+        "id": "baruch-spinoza-ethics",
+        "author": "Baruch Spinoza",
+        "title": "Ethics",
+        "cover": "ethics",
+        "annotation": "Geometry applied to divinity: one substance, God-or-Nature, infinite attributes, modes following necessarily; affects mapped — joy, sadness, desire — bondage to passion and freedom adequate understanding.",
+        "context": "Refused Amsterdam synagogue ban 1656, lens-grinder's life, finished 1675, printed posthumously 1677 and banned; it grounded German Idealism, Deleuze, Einstein's God."
+      },
+      {
+        "id": "john-locke-two-treatises-of-government",
+        "author": "John Locke",
+        "title": "Two Treatises of Government",
+        "cover": "liberty",
+        "annotation": "Filmer refuted: paternal power no royal warrant; state of nature sociable, property by labor, trust forfeited by tyranny, dissolution appealing to heaven — limited constitutionalism with a right of resistance.",
+        "context": "Secretly drafted for Monmouth rising, published anonymously 1689 after Glorious Revolution; Madison and Jefferson carried its clauses into Declarations."
+      },
+      {
+        "id": "john-locke-an-essay-concerning-human-understanding",
+        "author": "John Locke",
+        "title": "An Essay Concerning Human Understanding",
+        "cover": "mind",
+        "annotation": "Mind as white paper; simple ideas from sensation and reflection, complex ones compounded; primary and secondary qualities, personal identity as continuity of consciousness — innateness demolished.",
+        "context": "Begun with the Cambridge Club 1671, refined in exile, published 1690; it founded empiricism, educated Voltaire, Hume, and developmental psychology."
+      },
+      {
+        "id": "isaac-newton-philosophi-naturalis-principia-mathematica-mathematical-principles-of-natural-philosophy",
+        "author": "Isaac Newton",
+        "title": "Philosophiæ Naturalis Principia Mathematica (Mathematical Principles of Natural Philosophy)",
+        "cover": "gravity",
+        "annotation": "Definitions, axioms, laws of motion and universal gravitation deducing ellipses, tides, comets, precessions — phenomena constrained by geometry, hypotheses non fingent.",
+        "context": "Prompted by Halley 1684, printed 1687 by Royal Society; it unified celestial and terrestrial mechanics, crowned the Scientific Revolution, and set the mechanistic worldview Kant would wake."
+      },
+      {
+        "id": "jonathan-swift-gullivers-travels",
+        "author": "Jonathan Swift",
+        "title": "Gulliver's Travels",
+        "cover": "travel",
+        "annotation": "Lilliput's pettiness, Brobdingnag's flesh, Laputa's useless science, Houyhnhnms' cold reason and Yahoos' filth — travel satire stripping humanity's pretensions to vermin-size.",
+        "context": "Published 1726 under Lambertus Dominicus pseudonym after Whig-exile disappointments; instantly canonical, it founded children's-adventure reception while its misanthropy kept adults unsettled."
+      },
+      {
+        "id": "voltaire-candide",
+        "author": "Voltaire",
+        "title": "Candide",
+        "cover": "decameron",
+        "annotation": "Pangloss insists all is for the best while Lisbon quakes, auto-da-fés burn, Eldorado tempts and gardens get tilled — optimism flogged with fairy-tale velocity.",
+        "context": "1759, anonymously, days after Seven Years' War scandals and Lisbon earthquake shattered Leibnizian theodicy; Frederick mocked it, Catherine bought copies, and \"cultivate our garden\" entered the language."
+      },
+      {
+        "id": "david-hume-a-treatise-of-human-nature",
+        "author": "David Hume",
+        "title": "A Treatise of Human Nature",
+        "cover": "nature",
+        "annotation": "Ideas copy impressions; causation as custom, self as bundle, reason slave of the passions, ought-is gap, probability belief — empirical science of man pushed to skeptical conclusions.",
+        "context": "Written in La Flèche 1734–36, published 1739–40 to \"dead-born\" silence; it woke Kant from dogmatic slumber and anchors analytic epistemology, ethics and AI debate."
+      },
+      {
+        "id": "jean-jacques-rousseau-the-social-contract",
+        "author": "Jean-Jacques Rousseau",
+        "title": "The Social Contract",
+        "cover": "contract",
+        "annotation": "Forced to be free: general will indivisible, sovereignty inalienable, legislator godlike, civil religion tolerated — legitimate political association reconstructed from radical equality.",
+        "context": "Published 1762, burned in Paris and Geneva the same year; Jacobins worshipped it, Tocqueville and Isaiah Berlin diagnosed its totalitarian germ."
+      },
+      {
+        "id": "jean-jacques-rousseau-emile-or-on-education",
+        "author": "Jean-Jacques Rousseau",
+        "title": "Emile, or On Education",
+        "cover": "education",
+        "annotation": "Negative tutoring keeps natural goodness unspoiled: senses first, things not books, adolescence's awakening (Profession of Faith of the Savoyard Vicar), Sophie for the companion — education as protection from society.",
+        "context": "Same 1762 condemnation as the Contract for its Vicar's deism; it reshaped Pestalozzi, Montessori, Dewey and every child-centered curriculum since."
+      },
+      {
+        "id": "adam-smith-the-wealth-of-nations",
+        "author": "Adam Smith",
+        "title": "The Wealth of Nations",
+        "cover": "capital",
+        "annotation": "Division of labour's pin factory, prices resolved into wages-profit-rent, self-interest feeding invisible supply, mercantilism unpicked, capital accumulation and history of rents — political economy's first architecture.",
+        "context": "Published 1776 after Toulouse-Bordeaux salon years and American tour; it supplied classical liberalism and Marx alike their vocabulary of value and growth."
+      },
+      {
+        "id": "immanuel-kant-critique-of-pure-reason",
+        "author": "Immanuel Kant",
+        "title": "Critique of Pure Reason",
+        "cover": "pure-reason",
+        "annotation": "Copernican turn: objects conform to cognition; space-time pure intuitions, twelve categories, schematism, paralogisms, antinomies, ideal of pure reason — metaphysics bounded, experience saved.",
+        "context": "First edition 1781, second 1787 after Hume's alarm and Pietist schooling; it split nineteenth-century philosophy into Neo-Kantian, Idealist and positivist streams."
+      },
+      {
+        "id": "immanuel-kant-groundwork-of-the-metaphysics-of-morals",
+        "author": "Immanuel Kant",
+        "title": "Groundwork of the Metaphysics of Morals",
+        "cover": "conscience",
+        "annotation": "Good will alone unconditional; categorical imperative — universal law, humanity as end, kingdom of ends — autonomy versus heteronomy, dignity above price.",
+        "context": "1785, between the Critique's reception and the Prussian censorship tightening; it became ethics' secular scripture and its hardest target."
+      },
+      {
+        "id": "alexander-hamilton-james-madison-john-jay-the-federalist-papers",
+        "author": "Alexander Hamilton, James Madison, John Jay",
+        "title": "The Federalist Papers",
+        "cover": "federalist",
+        "annotation": "Eighty-five newspaper essays urging ratification: extended republic curing faction, energy in executive, senate as check, judiciary as least dangerous branch, bill of rights unnecessary-but-eventually-added.",
+        "context": "Written winter 1787–88 in New York against Anti-Federalists; still cited by Supreme Court as authoritative original-intent commentary."
+      },
+      {
+        "id": "mary-wollstonecraft-a-vindication-of-the-rights-of-woman",
+        "author": "Mary Wollstonecraft",
+        "title": "A Vindication of the Rights of Woman",
+        "cover": "rights",
+        "annotation": "Wollstonecraft argues that women are denied the education needed to develop their judgment and to act as independent citizens. She asks how much of what passes for natural difference is learned through custom.",
+        "context": "The book appeared in 1792, amid debates over rights and education during the French Revolution. Wollstonecraft challenges accounts of education, including Rousseau’s, that prepare women mainly to please men.",
+        "genre": "Political essay",
+        "date": "1792",
+        "edition": {
+          "label": "A Vindication of the Rights of Woman",
+          "url": "https://www.gutenberg.org/ebooks/3420"
+        },
+        "question": "Which passages distinguish habits learned through education from capacities the author considers shared?"
+      }
+    ]
+  },
+  {
+    "id": "nineteenth-century",
+    "title": "Nineteenth century",
+    "subtitle": "Romanticism, realism and industrial society",
+    "books": [
+      {
+        "id": "johann-wolfgang-von-goethe-faust",
+        "author": "Johann Wolfgang von Goethe",
+        "title": "Faust",
+        "cover": "faust",
+        "annotation": "Scholar-pact: Gretchen's tragedy in Part One, Helen of Troy and imperial allegory in Part Two — striving redeemed only when serving others, \"the eternal feminine draws us upward.\"",
+        "context": "Decades-long composition (Urfaust 1770s, Part One 1808, Part Two completed 1831, published posthumously 1832); Marlowe's precursor inverted, it became Germany's national drama and musician's magnet."
+      },
+      {
+        "id": "jane-austen-pride-and-prejudice",
+        "author": "Jane Austen",
+        "title": "Pride and Prejudice",
+        "cover": "novel",
+        "annotation": "Elizabeth Bennet tries to make sense of the people entering her family’s circle. Conversations, visits and letters gradually expose how class, money and first impressions enter her judgments.",
+        "context": "Austen’s novel appeared in 1813. The Bennet sisters’ options are shaped by the inheritance arrangements of their household and by the economic consequences of marriage.",
+        "genre": "Novel",
+        "date": "1813",
+        "edition": {
+          "label": "Pride and Prejudice",
+          "url": "https://www.gutenberg.org/ebooks/1342"
+        },
+        "question": "What does the opening chapter tell us about the assumptions behind the first sentence?"
+      },
+      {
+        "id": "jane-austen-emma",
+        "author": "Jane Austen",
+        "title": "Emma",
+        "cover": "novel",
+        "annotation": "Handsome, rich, self-satisfied Emma match-makes ruinously, misses Frank Churchill's game and Knightley's worth, and is instructed by Mr. Weston's tea — comedy of misunderstanding with a heroine who must grow.",
+        "context": "Written during Napoleonic blockade months, published 1815 to the Prince Regent's dedication demand; its \"three or four families\" canvas hid the deepest analysis of class and self-deceit."
+      },
+      {
+        "id": "georg-wilhelm-friedrich-hegel-the-phenomenology-of-spirit",
+        "author": "Georg Wilhelm Friedrich Hegel",
+        "title": "The Phenomenology of Spirit",
+        "cover": "spirit",
+        "annotation": "Consciousness ascends through sense-certainty, perception, understanding, self-consciousness, master-slave struggle, unhappy conscience, reason, spirit, religion to absolute knowing — truth as the whole moving.",
+        "context": "Finished in Jena under French cannon-shot 1806, published 1807; it seeded Marx's inversion, Kojève's twentieth-century readings, and continental philosophy's historicism."
+      },
+      {
+        "id": "alexis-de-tocqueville-democracy-in-america",
+        "author": "Alexis de Tocqueville",
+        "title": "Democracy in America",
+        "cover": "american",
+        "annotation": "Journey through Jacksonian prisons and townships yields diagnosis: equality's passion, tyranny of majority, associational art, individualism soft-despotism, religion as first American institution.",
+        "context": "Volume I 1835, II 1840 after nine months' official visit 1831; it remains the classic external portrait of America and a liberal warning to Europe."
+      },
+      {
+        "id": "sren-kierkegaard-fear-and-trembling",
+        "author": "Søren Kierkegaard",
+        "title": "Fear and Trembling",
+        "cover": "leap",
+        "annotation": "Silent agonio of faith: Abraham raising Isaac above ethics — teleological suspension, the knight of faith vs infinite resignation, pseudonymous Johannes de silentio trembling at the paradox.",
+        "context": "1843 amid broken engagement to Regine Bolette and Hegelian Copenhagen; it opened existentialism and theology's debate on divine command."
+      },
+      {
+        "id": "karl-marx-das-kapital",
+        "author": "Karl Marx",
+        "title": "Das Kapital",
+        "cover": "capital",
+        "annotation": "Commodity fetishism, labor-value, surplus extracted invisibly in consumption of labor-power, primitive accumulation, falling tendency, simple reproduction schemes — capitalism anatomized from within its own categories.",
+        "context": "Volume I 1867 from British Museum desks after 1848 exile; Engels edited II–III posthumously; it split economics into schools and powered revolutions claiming its name."
+      },
+      {
+        "id": "karl-marx-and-friedrich-engels-the-communist-manifesto",
+        "author": "Karl Marx and Friedrich Engels",
+        "title": "The Communist Manifesto",
+        "cover": "manifesto",
+        "annotation": "Bourgeoisie revolutionary of production, proletariat its gravedigger, specter haunting Europe, ten planks, \"workers have no country\" — pamphlet as compressed world-history of class struggle.",
+        "context": "Commissioned by Brussels' League of the Just, published February 1848 days before Paris rising; translated everywhere, it outlived its authors' hopes and empires."
+      },
+      {
+        "id": "john-stuart-mill-on-liberty",
+        "author": "John Stuart Mill",
+        "title": "On Liberty",
+        "cover": "liberty",
+        "annotation": "Harm principle: society may coerce only self-regarding conduct exempt; tyranny of majority over taste and talk, experiments of living, individuality as utility's ingredient.",
+        "context": "1859, year of Darwin's Origin, after Harriet Taylor's influence and Benthamite childhood breakdown; it remains liberalism's working definition of free-speech limits."
+      },
+      {
+        "id": "john-stuart-mill-utilitarianism",
+        "author": "John Stuart Mill",
+        "title": "Utilitarianism",
+        "cover": "utilitarianism",
+        "annotation": "Qualities of pleasures distinguish higher/lower, rule-of-life hedonic calculus, justice as condensed utility, sanction internal conscience — utilitarianism defended against vulgarization.",
+        "context": "Sketches from 1861 Fraser's Magazine essays amid Coleridgean turn; it standardized consequentialism and provoked Sidgwick, Moore, Rawls replies."
+      },
+      {
+        "id": "charles-darwin-on-the-origin-of-species",
+        "author": "Charles Darwin",
+        "title": "On the Origin of Species",
+        "cover": "origin",
+        "annotation": "Darwin brings together observations of breeding, variation and competition to explain how inherited traits can become more common over generations and how lineages diverge.",
+        "context": "The first edition appeared in 1859. Darwin revised the book substantially across editions. The digital text linked here is from the sixth edition, so its wording and chapter numbering can differ from the first.",
+        "genre": "Natural history",
+        "date": "1859",
+        "edition": {
+          "label": "On the Origin of Species, sixth edition",
+          "url": "https://www.gutenberg.org/ebooks/2009"
+        },
+        "question": "Why does Darwin start his argument with variation under domestication?"
+      },
+      {
+        "id": "herman-melville-moby-dick",
+        "author": "Herman Melville",
+        "title": "Moby-Dick",
+        "cover": "whale",
+        "annotation": "Ishmael ships out on the Pequod; Ahab's monomaniacal hunt for the white whale drags crew, Queequeg's pact, cetological digressions, and the orphan narrator's survival in coffin-life-buoy.",
+        "context": "1851 after Polynesian voyaging and Hawthorne encouragement; initial failure, revived 1920s as American epic — whale as God, machine, obsession, text."
+      },
+      {
+        "id": "fyodor-dostoevsky-crime-and-punishment",
+        "author": "Fyodor Dostoevsky",
+        "title": "Crime and Punishment",
+        "cover": "guilt",
+        "annotation": "Student Raskolnikov murders the pawnbroker to test Napoleon-complex arithmetic, fevers through Petersburg garrets, Sonya's reading of Lazarus, Siberian epilogue of confession and resurrection.",
+        "context": "Serialized 1866 after gambling debt and mock-execution trauma; its polyphonic psyche anticipated Nietzsche and Freud's guilty civilization."
+      },
+      {
+        "id": "fyodor-dostoevsky-the-brothers-karamazov",
+        "author": "Fyodor Dostoevsky",
+        "title": "The Brothers Karamazov",
+        "cover": "brothers",
+        "annotation": "Patricide suspects Dmitri, Ivan, Smerdyakov; Elder Zosima's love-active, Grand Inquisitor poem within — faith, doubt, children's suffering, and Alyosha's stone-by-stone affirmative answer.",
+        "context": "1879–80 final novel, months before his death; Freud called it greatest ever, Einstein read it, and its \"if God does not exist everything permitted\" frames modern ethics."
+      },
+      {
+        "id": "leo-tolstoy-war-and-peace",
+        "author": "Leo Tolstoy",
+        "title": "War and Peace",
+        "cover": "war",
+        "annotation": "1805–1812 salons, Austerlitz sky, Borodino fog, Moscow fire, Pierre's Freemasonry, Andrei's death-question, Natasha's ballroom vitality — history's swarm narrated beside intimate searching.",
+        "context": "Five years' drafts after Decembrist-era research, serialized 1865–69; Tolstoy disclaimed the novel-form, and its philosophy of history annoyed historians and enraptured readers."
+      },
+      {
+        "id": "leo-tolstoy-anna-karenina",
+        "author": "Leo Tolstoy",
+        "title": "Anna Karenina",
+        "cover": "passion",
+        "annotation": "\"All happy families alike\": Anna's train-platform entrance, Vronsky duel, Levin's mowing and agrarian doubts, Kitty's nursing — adultery tragedy crossed with provincial regeneration.",
+        "context": "1875–77 serialization after the Sergius crisis and pedagogical experiments; Dostoevsky hailed it as European-level perfection of the psychological novel."
+      },
+      {
+        "id": "mark-twain-adventures-of-huckleberry-finn",
+        "author": "Mark Twain",
+        "title": "Adventures of Huckleberry Finn",
+        "cover": "river",
+        "annotation": "Raft down Mississippi: Pap's violence, duke and king grifters, Jim's humanity, Huck choosing damnation over informing — vernacular voice exposes slavery inside boyish fun.",
+        "context": "Written 1876–83 in exile after financial shipwrecks; banned in Concord libraries 1885, rehabilitated by Hemingway's claim all American fiction flows from it."
+      },
+      {
+        "id": "friedrich-nietzsche-thus-spoke-zarathustra",
+        "author": "Friedrich Nietzsche",
+        "title": "Thus Spoke Zarathustra",
+        "cover": "zarathustra",
+        "annotation": "Prophetic parables: God dead, Übermensch, eternal recurrence, will to power, three metamorphoses camel-lion-child — philosophy performed as scripture against scripture.",
+        "context": "Parts I–IV 1883–85 after Basel professorship collapse and Lou-Salomé rupture; Wagner-refugee thought turned Wagnerian style against Wagner, influencing Mann, Kafka, Strauss tone-poem."
+      },
+      {
+        "id": "friedrich-nietzsche-beyond-good-and-evil",
+        "author": "Friedrich Nietzsche",
+        "title": "Beyond Good and Evil",
+        "cover": "beyond",
+        "annotation": "Prejudices of philosophers unmasked: will to power as interpretation, master/slave moral genealogy begun, new philosophers as commanders, danger of nationalism sniffed early.",
+        "context": "1886 privately printed amid Sils-Maria isolation and coming collapse; sister Elisabeth later abused it for Nazism, which Nietzsche's own antisemitism-jibes disallow."
+      },
+      {
+        "id": "friedrich-nietzsche-on-the-genealogy-of-morals",
+        "author": "Friedrich Nietzsche",
+        "title": "On the Genealogy of Morals",
+        "cover": "morals",
+        "annotation": "Three essays: bad conscience from creditor-debt ritual, ascetic priests breeding nihilism, ressentiment flipping noble values — morality historicized with hammer-proverbs.",
+        "context": "1887 after Paul Rée quarrel and Fouillée's reviews; it founded genealogical method for Foucault, psychoanalysis's guilt studies, and continental moral skepticism."
+      }
+    ]
+  },
+  {
+    "id": "twentieth-century",
+    "title": "Twentieth century",
+    "subtitle": "Modernism, psychology and political thought",
+    "books": [
+      {
+        "id": "sigmund-freud-the-interpretation-of-dreams",
+        "author": "Sigmund Freud",
+        "title": "The Interpretation of Dreams",
+        "cover": "dreams",
+        "annotation": "Wish-fulfilment disguised by censoring work: manifest/latent content, condensation, displacement, infantile wishes, Oedipus sample — unconscious given a deciphering technique.",
+        "context": "1899 dated 1900 after Breuer's Studies on Hysteria and self-analysis; initially ignored, adopted by Rank, Jung, Jones, and surrealists, it colonized twentieth-century culture."
+      },
+      {
+        "id": "sigmund-freud-civilization-and-its-discontents",
+        "author": "Sigmund Freud",
+        "title": "Civilization and Its Discontents",
+        "cover": "neurosis",
+        "annotation": "Libido and aggression dammed by superego's guilt; oceanic feeling questioned, happiness priced in security, sublimation, death drive — culture as tragic bargain.",
+        "context": "1930 after World War, daughter's death, cancer; addressed to Ferenczi's ghost, it spoke to Marcuse, Fromm and every later psycho-political pessimism."
+      },
+      {
+        "id": "max-weber-the-protestant-ethic-and-the-spirit-of-capitalism",
+        "author": "Max Weber",
+        "title": "The Protestant Ethic and the Spirit of Capitalism",
+        "cover": "protestant",
+        "annotation": "Franklin's maxims as ethos; Luther's calling, Calvinist elect anxiety driving methodical labor, inner-worldly asceticism, iron cage of rationalized modernity — idea-causal sociology launched.",
+        "context": "1904–05 essays after American trip and Ritschl controversy; rebutting Sombart and Fels, it became sociology's founding thesis and perpetual battleground."
+      },
+      {
+        "id": "james-joyce-ulysses",
+        "author": "James Joyce",
+        "title": "Ulysses",
+        "cover": "epic",
+        "annotation": "16 June 1904 Dublin: Bloom's ad-agency errands, Stephen's tower regrets, Circe hallucination, Penelope's yes — Homeric scaffold under stream-of-consciousness, parody, catechism, every style.",
+        "context": "Serialized in Little Review 1918–20, obscenity prosecution halted US print until 1933 Random House; Hughes/Powers translation aid, Woolf's envy, Eliot's endorsement sealed modernism's monument."
+      },
+      {
+        "id": "james-joyce-a-portrait-of-the-artist-as-a-young-man",
+        "author": "James Joyce",
+        "title": "A Portrait of the Artist as a Young Man",
+        "cover": "portrait",
+        "annotation": "Baby tuck, Clongowes bullies, Christmas fallacy fight, retreats, hell-fire sermon, aesthetic theory, flight on wings — free indirect style growing with Stephen's mind.",
+        "context": "1904–14 as Dedalus rewritten from personal notes; serial trouble in The Egoist delayed book publication to 1916 — the Künstlerroman template for the century."
+      },
+      {
+        "id": "virginia-woolf-to-the-lighthouse",
+        "author": "Virginia Woolf",
+        "title": "To the Lighthouse",
+        "cover": "lighthouse",
+        "annotation": "Ramsay house summers and war-gap: Time Passes bracketed decade, lighthouse reached in \"Resurrection\" section — consciousness, grief, painting's vision, marriage's weather patterns.",
+        "context": "1927 after Bloomsbury and her own bout writing at Hogarth Press; Mrs Ramsay modeled on parents, Lily on herself, and its sentence-work redefined novelistic time."
+      },
+      {
+        "id": "virginia-woolf-a-room-of-ones-own",
+        "author": "Virginia Woolf",
+        "title": "A Room of One's Own",
+        "cover": "room",
+        "annotation": "Women and fiction: £500 and lock on door, Judith Shakespeare buried unlived, Oxbridge vs women's college lunch contrast, androgyny of creative mind — essay as fiction-shaped argument.",
+        "context": "1928–29 Newnham and Girton lectures expanded 1929; it named structural exclusion and became feminist criticism's charter sentence."
+      },
+      {
+        "id": "franz-kafka-the-trial",
+        "author": "Franz Kafka",
+        "title": "The Trial",
+        "cover": "trial",
+        "annotation": "Josef K arrested without charge, attics of officials, painter Titorelli's three acquittals, cathedral parable Before the Law, throat-cut \"like a dog\" — bureaucracy as theological horror.",
+        "context": "1914–15 fragments published 1925 by Max Brod against testamentary destruction order; Nazi era and Soviet show-trials made it twentieth-century's verdict document."
+      },
+      {
+        "id": "franz-kafka-the-metamorphosis",
+        "author": "Franz Kafka",
+        "title": "The Metamorphosis",
+        "cover": "insect",
+        "annotation": "Gregor Samsa wakes insect-armored; family feeds him shamefully, sister's violin scene, apple lodged, death swept — alienation of wage-life rendered literally.",
+        "context": "Written November 1912 in one sitting after Felice Bauer correspondence; published 1915 Die Weisse Blätter; expressionists claimed it, and it became school-anthology staple worldwide."
+      },
+      {
+        "id": "martin-heidegger-being-and-time",
+        "author": "Martin Heidegger",
+        "title": "Being and Time",
+        "cover": "being",
+        "annotation": "Question of Being forgotten: Dasein's being-in-the-world, care, thrownness, fallen das Man, anxiety revealing nullity, being-toward-death, temporality as horizon — fundamental ontology.",
+        "context": "1927 from Marburg lectures under Husserl's phenomenology, dedicated to his mentor; Sartre, Gadamer, Derrida, Merleau-Ponty all built on or against it, and its 1933 rectorate still shadows reception."
+      },
+      {
+        "id": "albert-camus-the-stranger",
+        "author": "Albert Camus",
+        "title": "The Stranger",
+        "cover": "absurd",
+        "annotation": "Meursault indifferent at mother's funeral, sun-struck murder on beach, trial condemning his lack of tears, cosmic indifference embraced before execution — absurd hero's diary.",
+        "context": "1942 Gallimard launch alongside Sisyphe essay in occupied France, Algerian settler background; Sartre's \"explanation\" framed it, and it became absurdism's narrative signature."
+      },
+      {
+        "id": "albert-camus-the-myth-of-sisyphus",
+        "author": "Albert Camus",
+        "title": "The Myth of Sisyphus",
+        "cover": "sisyphus",
+        "annotation": "One truly serious philosophical problem: suicide weighed against absurd divorce of man and world; Don Juan, actor, conqueror, artist as absurd exemplars, Sisyphus imagined happy.",
+        "context": "1942 essay after Kierkegaard, Shestov, Jaspers detours and tuberculosis; it paired with Stranger to define existential-humanist option separate from Sartre's later atheism."
+      },
+      {
+        "id": "jean-paul-sartre-being-and-nothingness",
+        "author": "Jean-Paul Sartre",
+        "title": "Being and Nothingness",
+        "cover": "nothingness",
+        "annotation": "Pre-reflective cogito, facticity/transcendence, bad faith waiter and seduction, being-for-others shame of the Look, nothingness at heart of freedom — phenomenological ontology of human reality.",
+        "context": "1943 written under Occupation, drawing on Heidegger, Husserl, Beauvoir's corrections; No Exit staged contemporaneously, and it armed French intellectual resistance to determinism."
+      },
+      {
+        "id": "george-orwell-1984",
+        "author": "George Orwell",
+        "title": "1984",
+        "cover": "nineteen",
+        "annotation": "Winston rewrites Ministry of Truth, Julia's room above shop, Brotherhood bait, Room 101 rats, \"loved Big Brother\" — Newspeak, doublethink, telescreen surveillance engineered total control.",
+        "context": "1948 draft on Jura against Stalin show-trials, atomic dawn, wartime MOI memories; Secker 1949, BBC serializations, and its adjectives entering daily political lexicon."
+      },
+      {
+        "id": "hannah-arendt-the-origins-of-totalitarianism",
+        "author": "Hannah Arendt",
+        "title": "The Origins of Totalitarianism",
+        "cover": "totalitarian",
+        "annotation": "Antisemitism's secularization, imperialism's raciology and bureau terror, then Nazism/Stalinism as mass movements making men superfluous — totalitarian novelty analyzed comparatively.",
+        "context": "1951 after 1943–50 refugee-to-American scholarship years and Eichmann prep; banality-of-evil later developed its premises, and its \"right to have rights\" anchors human-rights discourse."
+      }
+    ]
+  }
+]
