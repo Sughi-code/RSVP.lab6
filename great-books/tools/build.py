@@ -12,7 +12,8 @@ BOOKS = PUBLIC / 'books'
 ORIGIN = json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))['origin']
 ERAS = json.loads((ROOT / 'data/books.json').read_text(encoding='utf-8'))
 SAFE_ID = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
-HOME_DESCRIPTION = 'Explore 120 works of literature, philosophy, history and science in a catalogue arranged across five eras.'
+HOME_DESCRIPTION = 'A knowledge base for the Great Books of the Western World - the works that shaped the Western mind. Every entry carries its number in the canon and links to its own book page.'
+COPY_NOTE = 'Texts and images on this site are protected: please do not copy or reuse them without permission.'
 ERA_LINK_LABELS = {
     'middle-ages': 'Middle Ages',
     'enlightenment': 'Enlightenment',
@@ -190,7 +191,7 @@ def home(books):
   <section class="intro">
     <div>
       <h1>Great Books of<br class="intro-break"> the Western tradition</h1>
-      <p class="lead">{len(books)} works of literature, philosophy, history and science.</p>
+      <p class="lead">At the heart of a classical Western education stands the Western canon — the Great Books of the Western World, the foundational works of literature, philosophy, science and politics that shaped the European and American intellectual tradition. This site is a deep catalogue and knowledge base for those {len(books)} works: every entry carries its number in the general list and links to its own book page, where you can open the full card of the work.</p>
       <p class="presence"><span class="presence-dot" aria-hidden="true"></span>
         Online now <span data-presence>Unavailable</span>
         <a class="presence-settings" href="#analytics">Analytics preferences</a></p>
@@ -218,10 +219,11 @@ def home(books):
   </section>
   <section class="info-panel" id="about" aria-labelledby="about-heading">
     <h2 id="about-heading">About the catalogue</h2>
-    <p>This course project brings together a selection of works in literature, philosophy, history, politics and science. The numbers follow the catalogue order. The
+    <p>This project is a knowledge base for the Western canon — the Great Books of the Western World whose influence formed the European and American intellectual tradition. The numbers follow the catalogue order. The
       <a href="https://www.sjc.edu/academic-programs/undergraduate/great-books-reading-list">St. John’s College reading list</a>
       provides a point of comparison.</p>
     <p>The SVG illustrations depict themes from the works. Some are shared across several books.</p>
+    <p>{COPY_NOTE}</p>
   </section>
   <section class="info-panel" id="analytics" aria-labelledby="analytics-heading">
     <h2 id="analytics-heading">Analytics preferences</h2>
@@ -290,6 +292,7 @@ def book_page(era, book, previous, following):
     </section>
 {bibliography}
     <p id="copy-status" class="copy-status" role="status" hidden></p>
+    <p class="copy-note">{COPY_NOTE}</p>
   </article>
   <nav class="book-pager" aria-label="More books">{after}</nav>
   <p class="back-link"><a href="/#work-{book['id']}">Back to this entry in the catalogue</a></p>
