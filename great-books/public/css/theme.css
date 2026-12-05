@@ -1,0 +1,14 @@
+:root {
+  color-scheme: dark;
+  --background: #15191b;
+  --surface: #1d2326;
+  --text: #f0eee6;
+  --muted: #b7c1c2;
+  --accent: #77ded3;
+  --on-accent: #142220;
+  --rule: #3a4549;
+  --accent-wash: #223837;
+  --radius: 12px;
+  --font-reading: Georgia, "Times New Roman", serif;
+  --font-interface: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
